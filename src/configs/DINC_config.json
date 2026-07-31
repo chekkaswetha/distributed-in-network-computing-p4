@@ -1,9 +1,9 @@
 {
     "directory config": {
-        "work": "/home/jesu3779/Documents/GitHub/DINC",
+        "work": "/home/swetha/Desktop/ACN/DINC",
         "log plot file name": "Fat-Tree_3depth_2branch.pdf",
         "p4 file": "./src/sample/Planter_DT/DT_performance_Iris.p4",
-        "BMv2": "/home/jesu3779/mysde/behavioral-model-1.15.0"
+        "BMv2": "/usr/bin"
     },
     "network config": {
         "topology": "Fat-Tree",
@@ -81,12 +81,12 @@
             "position"
         ],
         "existed sliced p4 file": [
-            "/home/jesu3779/Documents/GitHub/DINC/src/temp/P4/E0_control.p4",
-            "/home/jesu3779/Documents/GitHub/DINC/src/temp/P4/E1_control.p4",
-            "/home/jesu3779/Documents/GitHub/DINC/src/temp/P4/E2_control.p4",
-            "/home/jesu3779/Documents/GitHub/DINC/src/temp/P4/E0_control-apply.p4",
-            "/home/jesu3779/Documents/GitHub/DINC/src/temp/P4/E1_control-apply.p4",
-            "/home/jesu3779/Documents/GitHub/DINC/src/temp/P4/E2_control-apply.p4"
+            "/home/swetha/Desktop/ACN/DINC/src/temp/P4/E0_control.p4",
+            "/home/swetha/Desktop/ACN/DINC/src/temp/P4/E1_control.p4",
+            "/home/swetha/Desktop/ACN/DINC/src/temp/P4/E2_control.p4",
+            "/home/swetha/Desktop/ACN/DINC/src/temp/P4/E0_control-apply.p4",
+            "/home/swetha/Desktop/ACN/DINC/src/temp/P4/E1_control-apply.p4",
+            "/home/swetha/Desktop/ACN/DINC/src/temp/P4/E2_control-apply.p4"
         ],
         "stage": [
             5,
